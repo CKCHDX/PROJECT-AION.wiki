@@ -1,4 +1,4 @@
-# 02-Status
+# X2-Status
 
 This **Status** page tracks current milestones, project roadmap, and health indicators for AION.
 
