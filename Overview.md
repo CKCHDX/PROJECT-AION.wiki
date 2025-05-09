@@ -1,5 +1,3 @@
-# X01-Overview
-
 Welcome to the **Overview** page of the AION Wiki. This section provides a high-level description of the project, its core goals, the overall system flow, and key conceptual building blocks.
 
 ## 1. Introduction
