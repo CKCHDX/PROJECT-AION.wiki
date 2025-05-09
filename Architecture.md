@@ -75,6 +75,3 @@ struct stream_frame {
 | Memory Subsystem | Control Panel    | Shared memory & events  |
 | Learning Engine  | TTS Module       | Cluster IDs → phonemes  |
 
----
-
-*Next: 04-Build-and-Toolchain.*
