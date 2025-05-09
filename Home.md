@@ -2,8 +2,6 @@
 
 Welcome to the **Overview** page of the AION Wiki. This section provides a high-level description of the project, its core goals, the overall system flow, and key conceptual building blocks.
 
----
-
 ## 1. Introduction
 
 AION is an experimental zero-knowledge AI operating system written in C and x86 assembly. Unlike traditional OSes that rely on existing drivers and libraries, AION boots on raw hardware (or QEMU) with no prior device or language knowledge, and learns through self-supervised methods.
@@ -33,13 +31,10 @@ AION is an experimental zero-knowledge AI operating system written in C and x86 
 * **Learning Loop**: Continuous self-supervised cycle of sampling, encoding, clustering, and abstraction.
 
 ## 5. Terminology
-
+_______________________________________________________________________________
 | Term              | Definition                                              |
 | ----------------- | ------------------------------------------------------- |
 | Zero-Knowledge    | Bootstrapping without prior driver or language support. |
 | Self-Supervision  | Learning from raw data without external labels.         |
 | Few-Shot Learning | Mapping raw clusters to labels from sparse examples.    |
-
----
-
-*Next: flesh out detailed Architecture on the next page.*
+|_____________________________________________________________________________|
