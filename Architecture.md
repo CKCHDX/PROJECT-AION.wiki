@@ -18,50 +18,10 @@ This **Architecture** page breaks down AION’s internal modules, interfaces, an
 
 ---
 
-## 2. Component Diagram
+## 2. Component structure
 
-> *(Insert block diagram showing data flows between Bootloader → Kernel Core → Probe → Filter → Learning Engine → Memory → Panels → TTS)*
+Bootloader → Kernel Core → Probe → Filter → Learning Engine → Memory → Panels → TTS)*
 
----
-
-## 3. Interfaces and Data Structures
-
-### 3.1 Bootloader → Kernel Interface
-
-```c
-// boot_hdr.h
-struct boot_header {
-    uint32_t magic;
-    uint32_t flags;
-    uint32_t mem_lower;
-    uint32_t mem_upper;
-};
-```
-
-### 3.2 Kernel Data Structures
-
-```c
-// task.h
-struct task {
-    int pid;
-    void *stack_ptr;
-    state_t state;
-};
-```
-
-### 3.3 Probe Output Frame
-
-```c
-// sensory.h
-#define MAX_STREAMS 16
-struct stream_frame {
-    uint8_t data[FRAME_SIZE];
-    size_t length;
-    timestamp_t ts;
-};
-```
-
----
 
 ## 4. Module Interactions
 
