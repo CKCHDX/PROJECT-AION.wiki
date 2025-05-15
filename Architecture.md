@@ -10,7 +10,7 @@ This **Architecture** page breaks down AION’s internal modules, interfaces, an
 * **Entropy Filter** (`kernel/entropy_filter.c`, `entropy_filter.o`)
 * **Learning Engine**
 
-  * **Brain Stem** (`kernel/aion/stem/brain_stem.c`)
+  * **Praxon** (`kernel/aion/stem/brain_stem.c`)
   * **Clustering** (`kernel/aion/brain/concept.c`, `intuition.c`)
 * **Memory Subsystem** (`kernel/aion/memory/ai_alloc.c`, `experience.c`)
 * **Control & I/O Panels** (`kernel/panel/`)
