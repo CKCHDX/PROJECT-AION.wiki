@@ -1,6 +1,6 @@
 Progress Overview (Updated May 14, 2025)
 
-Brain Stem Layer (✓ Complete)
+Praxon Stem Layer (✓ Complete)
 
 Reinforcement-learning core fully implemented in stem/ (Q-learning loop, state/action/reward modules). Self-contained: simulates internal state and rewards, emits real-time diagnostics on cycles, Q-values, chosen actions. 100% modular—no external sensor or effector dependencies. 
 
