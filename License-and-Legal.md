@@ -4,7 +4,7 @@ This **License & Legal** page describes the usage policy for AION.
 
 ## 1. Usage Rights
 
-AION is proprietary software created by the project author (you). It is intended **solely for personal use**. No license is granted for distribution, modification, or commercial use by others.
+AION is proprietary software created by the project author (CKCHDX). It is intended **solely for personal use**. No license is granted for distribution, modification, or commercial use by others.
 
 All rights are **reserved** by the author. Any copying, redistribution, or derivative works without explicit permission are prohibited.
 
