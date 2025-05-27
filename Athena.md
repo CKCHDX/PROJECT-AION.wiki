@@ -11,5 +11,6 @@ Decision Making: Balances logic, probability, and emotional weighting to guide a
 Language and Communication: Manages symbolic thinking, speech, and social
 
 
-![Editor _ Mermaid Chart-2025-05-22-201016](https://github.com/user-attachments/assets/a647b858-a154-4cc3-bcb6-52ee6a90e49a)
+![Editor _ Mermaid Chart-2025-05-27-084435](https://github.com/user-attachments/assets/55626e01-8c1a-48a7-9c82-9fc682216beb)
+
 
